@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f5f1e8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+#artwork {
+    width: 100%;
+    max-width: 650px;
+}
+
+canvas {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+}
